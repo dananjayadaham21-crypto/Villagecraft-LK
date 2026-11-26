@@ -63,7 +63,7 @@ Founder & Developer
 **Hansani**  
 Co-Developer & Design Contributor
 
-## 🇱🇰 Made in Sri Lanka
+## LK Made in Sri Lanka
 
 Supporting local creativity. Celebrating traditional craftsmanship. Connecting villages to the world.
 
